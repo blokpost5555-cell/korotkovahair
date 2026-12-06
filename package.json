@@ -1,0 +1,10 @@
+{
+  "name": "fuchsia-sphere-barber-card",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Адаптивная визитка парикмахера с записью в Telegram/VK",
+  "scripts": {
+    "start": "node server.js",
+    "qr": "node tools/make-qr.mjs"
+  }
+}

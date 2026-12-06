@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Визитка с QR-кодом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#09010c; --fuchsia:#ff00ff; --fuchsia-deep:#c400c4; --white:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#1a021e; color:var(--white); font-family:'Plus Jakarta Sans',sans-serif; }
+    .sheet { display:flex; flex-wrap:wrap; justify-content:center; gap:10mm; padding:24px 20px 40px; }
+    .card {
+      position:relative;
+      width:90mm; height:54mm;
+      overflow:hidden;
+      isolation:isolate;
+      border:1px solid rgba(255,255,255,.22);
+      border-radius:4mm;
+      background:
+        radial-gradient(ellipse at 8% 88%, rgba(196,0,196,.42), transparent 55%),
+        radial-gradient(circle at 92% 8%, rgba(196,0,196,.18), transparent 42%),
+        var(--ink);
+      box-shadow:0 14px 40px rgba(0,0,0,.45);
+    }
+    .card::after { content:''; position:absolute; z-index:0; inset:auto -14mm -24mm auto; width:52mm; height:52mm; border:1px solid rgba(255,255,255,.1); border-radius:50%; }
+    /* Вырезанный из IMG_3956.png силуэт стоит позади имени: тень отделяет его от грунта. */
+    .card__portrait {
+      position:absolute; z-index:1;
+      right:13mm; bottom:-11mm;
+      height:64mm; width:auto;
+      filter:drop-shadow(-6px 2px 14px rgba(0,0,0,.62)) drop-shadow(0 0 10px rgba(196,0,196,.16));
+    }
+    .card__veil {
+      position:absolute; z-index:2; inset:0; pointer-events:none;
+      background:
+        linear-gradient(90deg, rgba(9,1,12,.94) 0%, rgba(9,1,12,.78) 22%, rgba(9,1,12,.18) 48%, transparent 70%),
+        linear-gradient(0deg, rgba(9,1,12,.6) 0%, transparent 42%);
+    }
+    .card__info {
+      position:relative; z-index:3;
+      display:flex; flex-direction:column;
+      height:100%; padding:5.5mm 6mm;
+    }
+    .card__mark {
+      display:grid; place-items:center;
+      width:9mm; height:9mm;
+      border:1px solid rgba(255,255,255,.85);
+      border-radius:2mm;
+      background:rgba(9,1,12,.35);
+      font:700 12px 'Outfit',sans-serif;
+      letter-spacing:.02em;
+    }
+    .card__identity { margin-top:auto; margin-bottom:4mm; }
+    .card__name {
+      margin:0;
+      max-width:52mm;
+      font:800 26px/.94 'Outfit',sans-serif;
+      text-transform:uppercase;
+      letter-spacing:-.045em;
+      text-wrap:balance;
+      text-shadow:0 3px 20px rgba(9,1,12,.92);
+    }
+    .card__role { margin:2px 0 0; color:rgba(255,255,255,.78); font-size:11px; letter-spacing:.04em; }
+    .card__contact { font-size:11px; line-height:1.5; color:rgba(255,255,255,.88); overflow-wrap:anywhere; }
+    .card__address { margin-top:1mm; font-size:9px; line-height:1.35; color:rgba(255,255,255,.72); }
+    .card__url { margin-top:1mm; color:var(--fuchsia); font:600 10px 'Outfit',sans-serif; letter-spacing:.06em; overflow-wrap:anywhere; }
+    .card__qr {
+      position:absolute; z-index:4;
+      right:5mm; bottom:5mm;
+      width:20mm; padding:1.4mm;
+      border-radius:1.5mm;
+      background:#fff;
+      box-shadow:0 6px 18px rgba(0,0,0,.5);
+    }
+    .card__qr img { display:block; width:100%; height:auto; }
+    @page { size:90mm 54mm; margin:0; }
+    @media print {
+      body { background:#fff; }
+      .sheet { padding:0; gap:0; }
+      .card { box-shadow:none; break-inside:avoid; margin:0; }
+      * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <article class="card">
+      <img class="card__portrait" src="assets/portrait-cutout.png" alt="" aria-hidden="true">
+      <div class="card__veil" aria-hidden="true"></div>
+      <div class="card__info">
+        <span class="card__mark">&lt;3</span>
+        <div class="card__identity">
+          <div class="card__name" data-card-name>Татьяна Короткова</div>
+          <div class="card__role" data-card-role>Мастер-универсал</div>
+        </div>
+        <div class="card__contact">
+          <div data-card-phone>+7 (927) 378-61-64</div>
+          <div class="card__address" data-card-address>Калининград, ул. Согласия, 46</div>
+          <div class="card__url" data-card-url>vk.com/korotkovahair</div>
+        </div>
+      </div>
+      <div class="card__qr"><img src="assets/qr.svg" alt="QR-код на сайт мастера"></div>
+    </article>
+  </div>
+
+  <script src="data/content.js"></script>
+  <script>
+    (function () {
+      var m = window.SITE_DATA && window.SITE_DATA.master;
+      if (!m) return;
+      var map = {
+        '[data-card-name]': m.name,
+        '[data-card-role]': m.role,
+        '[data-card-phone]': m.phone,
+        '[data-card-address]': m.address,
+        '[data-card-url]': m.cardLinkLabel
+      };
+      Object.keys(map).forEach(function (selector) {
+        document.querySelectorAll(selector).forEach(function (el) { el.textContent = map[selector]; });
+      });
+    })();
+  </script>
+</body>
+</html>

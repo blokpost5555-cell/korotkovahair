@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09010c">
+  <meta name="description" content="Татьяна Короткова, мастер-универсал. Калининград, ул. Согласия, 46. Окрашивания, стрижки, укладки, кератин и уход за волосами. Запись онлайн.">
+  <title>Татьяна Короткова · мастер-универсал, Калининград</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="На главную">
+      <span class="brand__mark" data-initials>&lt;3</span>
+      <span class="brand__text">
+        <strong data-master-name>Татьяна Короткова</strong>
+        <small data-master-role>Мастер-универсал</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#top" class="is-active" aria-current="page">ГЛАВНАЯ</a>
+      <a href="#about">О МАСТЕРЕ</a>
+      <a href="#prices">УСЛУГИ И ЦЕНЫ</a>
+      <a href="#booking">ЗАПИСЬ</a>
+      <a href="#contacts">КОНТАКТЫ</a>
+    </nav>
+
+    <a class="btn btn--glass header__cta" href="#booking">
+      ЗАПИСАТЬСЯ
+      <svg class="icon"><use href="#i-arrow"/></svg>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+      <svg class="icon menu-toggle__open"><use href="#i-menu"/></svg>
+      <svg class="icon menu-toggle__close"><use href="#i-close"/></svg>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav aria-label="Мобильная навигация">
+      <a href="#top">ГЛАВНАЯ</a>
+      <a href="#about">О МАСТЕРЕ</a>
+      <a href="#prices">УСЛУГИ И ЦЕНЫ</a>
+      <a href="#booking">ЗАПИСЬ</a>
+      <a href="#contacts">КОНТАКТЫ</a>
+    </nav>
+    <a class="btn btn--glass" href="#booking">ЗАПИСАТЬСЯ <svg class="icon"><use href="#i-arrow"/></svg></a>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__fallback" aria-hidden="true"><span class="orb"></span></div>
+      <video class="hero__video" id="heroVideo" autoplay loop muted playsinline preload="auto" aria-hidden="true" tabindex="-1">
+        <source src="assets/bg-fuchsia-ball.mp4" type="video/mp4">
+      </video>
+      <div class="hero__vignette" aria-hidden="true"></div>
+      <canvas class="hero__particles" id="particles" aria-hidden="true"></canvas>
+
+      <div class="hero__grid layout">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span data-tagline="0">СТРИЖКА</span>
+            <span data-tagline="1">С ХАРАКТЕРОМ</span>
+          </h1>
+          <p class="hero__subtitle" data-subtitle>Окрашивания, стрижки, укладки, кератин и уход за волосами. Мастер-универсал с профессиональным образованием.</p>
+          <div class="hero__actions">
+            <a class="btn btn--glass btn--lg primary-action" href="#booking">
+              ЗАПИСАТЬСЯ
+              <svg class="icon"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="text-link" href="#prices">
+              СМОТРЕТЬ ЦЕНЫ
+              <svg class="icon"><use href="#i-arrow-down"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__spacer" aria-hidden="true"></div>
+
+        <ol class="hero__features" data-features>
+          <li><span class="hero__num">01</span><div><h2>ПРОФЕССИОНАЛЬНОЕ ОБРАЗОВАНИЕ</h2><p>Мастер-универсал: окрашивания, стрижки, укладки и уход за волосами.</p></div></li>
+          <li><span class="hero__num">02</span><div><h2>КЕРАТИН И ВОССТАНОВЛЕНИЕ</h2><p>Кератиновые и уходовые процедуры — отдельное направление работы.</p></div></li>
+          <li><span class="hero__num">03</span><div><h2>ЗАПИСЬ ЗА МИНУТУ</h2><p>Выберите услугу и время — заявка сразу придёт мастеру в ВКонтакте.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true"><span>ЛИСТАЙТЕ ВНИЗ</span><i></i></div>
+    </section>
+
+    <section class="section section--about" id="about">
+      <div class="layout">
+        <div class="section__head">
+          <h2 data-about-title>МАСТЕР-УНИВЕРСАЛ. ЦВЕТ, ФОРМА И УХОД</h2>
+          <p class="section__lead" data-bio>Мастер-универсал с профессиональным образованием. Работаю с окрашиваниями, стрижками, укладками, кератиновыми процедурами и уходом за волосами.</p>
+        </div>
+
+        <div class="about__body">
+          <figure class="portrait">
+            <img class="portrait__img" src="IMG_3956.png" width="1086" height="1448" alt="Татьяна Короткова, мастер-универсал" decoding="async">
+            <figcaption>ТАТЬЯНА КОРОТКОВА · МАСТЕР-УНИВЕРСАЛ</figcaption>
+          </figure>
+
+          <ol class="timeline" data-timeline>
+            <li><span>ЦВЕТ</span><p>Окрашивания: омбре, мелирование, окрашивание с восстановлением волос.</p></li>
+            <li><span>ФОРМА</span><p>Стрижки и укладки, вечерние и свадебные образы, крупные волны.</p></li>
+            <li><span>УХОД</span><p>Кератин, спа-процедуры и коллагеновое восстановление волос.</p></li>
+            <li><span>ДИПЛОМ</span><p>Профессиональное образование — основа работы мастера.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--prices" id="prices">
+      <div class="layout">
+        <div class="section__head section__head--split">
+          <h2>УСЛУГИ И ЦЕНЫ</h2>
+          <p class="section__lead">Выберите услугу — она сразу подставится в форму записи. Перечень работ и цены — из профиля мастера, детали уточняются при записи.</p>
+        </div>
+        <ol class="price-list" data-services>
+          <li><div class="price-list__main"><h3>Кератиновое выпрямление</h3></div><span class="price-list__time"></span><span class="price-list__price">4 000 ₽</span><button type="button" class="price-list__pick" data-pick="keratin-straight">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Мелирование волос</h3></div><span class="price-list__time"></span><span class="price-list__price">5 000 ₽</span><button type="button" class="price-list__pick" data-pick="highlighting">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Окрашивание омбре</h3></div><span class="price-list__time"></span><span class="price-list__price">5 000 ₽</span><button type="button" class="price-list__pick" data-pick="ombre">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Окрашивание</h3></div><span class="price-list__time"></span><span class="price-list__price">6 000 ₽</span><button type="button" class="price-list__pick" data-pick="color">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Окрашивание и восстановление волос</h3></div><span class="price-list__time"></span><span class="price-list__price">4 000 ₽</span><button type="button" class="price-list__pick" data-pick="color-restore">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Кератин</h3></div><span class="price-list__time"></span><span class="price-list__price">2 000 ₽</span><button type="button" class="price-list__pick" data-pick="keratin">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Макияж и прическа</h3></div><span class="price-list__time"></span><span class="price-list__price">3 000 ₽</span><button type="button" class="price-list__pick" data-pick="makeup-hair">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Вечерний образ</h3></div><span class="price-list__time"></span><span class="price-list__price">2 500 ₽</span><button type="button" class="price-list__pick" data-pick="evening">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Свадебный образ</h3></div><span class="price-list__time"></span><span class="price-list__price">3 000 ₽</span><button type="button" class="price-list__pick" data-pick="wedding">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Крупные волны</h3></div><span class="price-list__time"></span><span class="price-list__price">2 000 ₽</span><button type="button" class="price-list__pick" data-pick="waves">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Спа-процедуры для волос</h3></div><span class="price-list__time"></span><span class="price-list__price price-list__price--agreed">по договорённости</span><button type="button" class="price-list__pick" data-pick="spa">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+          <li><div class="price-list__main"><h3>Коллагеновое восстановление</h3></div><span class="price-list__time"></span><span class="price-list__price price-list__price--agreed">по договорённости</span><button type="button" class="price-list__pick" data-pick="collagen">ВЫБРАТЬ <svg class="icon"><use href="#i-arrow"/></svg></button></li>
+        </ol>
+        <p class="prices__note">Источник — профиль мастера на Яндекс Услугах. Цены и наличие уточняйте при записи.</p>
+      </div>
+    </section>
+
+    <section class="section section--booking" id="booking">
+      <div class="layout booking__grid">
+        <div class="booking__intro">
+          <h2 data-booking-title>ЗАПИСАТЬСЯ</h2>
+          <p class="section__lead" data-booking-lead>Заполните форму — мастер получит заявку с вашими данными и подтвердит время.</p>
+          <div class="booking__address">
+            <span class="booking__address-icon"><i data-lucide="map-pin"></i></span>
+            <div>
+              <span class="booking__address-label">АДРЕС МАСТЕРА</span>
+              <strong data-address-short>г. Калининград, ул. Согласия, 46</strong>
+            </div>
+            <a class="text-link" data-map href="https://yandex.ru/maps/?text=Калининград%20улица%20Согласия%2046" target="_blank" rel="noopener">Я НА КАРТАХ <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="booking__panel">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="field">
+              <label for="clientName">Как вас зовут</label>
+              <input id="clientName" name="name" type="text" autocomplete="name" maxlength="120" placeholder="Имя" required>
+              <p class="field__error" data-error-for="name"></p>
+            </div>
+            <div class="field">
+              <label for="clientPhone">Телефон</label>
+              <input id="clientPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="+7 999 000-00-00" required>
+              <p class="field__error" data-error-for="phone"></p>
+            </div>
+            <div class="field">
+              <label for="clientService">Услуга</label>
+              <select id="clientService" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="keratin-straight">Кератиновое выпрямление · 4 000 ₽</option>
+                <option value="highlighting">Мелирование волос · 5 000 ₽</option>
+                <option value="ombre">Окрашивание омбре · 5 000 ₽</option>
+                <option value="color">Окрашивание · 6 000 ₽</option>
+                <option value="color-restore">Окрашивание и восстановление волос · 4 000 ₽</option>
+                <option value="keratin">Кератин · 2 000 ₽</option>
+                <option value="makeup-hair">Макияж и прическа · 3 000 ₽</option>
+                <option value="evening">Вечерний образ · 2 500 ₽</option>
+                <option value="wedding">Свадебный образ · 3 000 ₽</option>
+                <option value="waves">Крупные волны · 2 000 ₽</option>
+                <option value="spa">Спа-процедуры для волос · по договорённости</option>
+                <option value="collagen">Коллагеновое восстановление · по договорённости</option>
+              </select>
+              <p class="field__error" data-error-for="service"></p>
+            </div>
+            <div class="field field--custom" id="customServiceField" hidden>
+              <label for="clientCustomService">Своя услуга</label>
+              <input id="clientCustomService" name="customService" type="text" maxlength="160" placeholder="Напишите, что хочется сделать" autocomplete="off">
+              <p class="field__error" data-error-for="customService"></p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="clientDate">Дата</label>
+                <input id="clientDate" name="date" type="date" required>
+                <p class="field__error" data-error-for="date"></p>
+              </div>
+              <div class="field">
+                <label for="clientTime">Время</label>
+                <select id="clientTime" name="time" required>
+                  <option value="">Выберите время</option>
+                  <option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option>
+                  <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                  <option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option>
+                  <option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option>
+                  <option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option>
+                  <option>20:00</option>
+                </select>
+                <p class="field__error" data-error-for="time"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="clientComment">Комментарий <span>(необязательно)</span></label>
+              <textarea id="clientComment" name="comment" rows="3" maxlength="1000" placeholder="Что хочется сделать, есть ли пожелания по времени"></textarea>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="website">Не заполняйте это поле</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="btn btn--primary btn--block" id="submitBtn" type="submit">
+              <span>ОТПРАВИТЬ ЗАЯВКУ</span>
+              <svg class="icon"><use href="#i-send"/></svg>
+            </button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <span class="booking-success__icon"><svg class="icon"><use href="#i-check"/></svg></span>
+            <h3 data-success-title>Заявка принята</h3>
+            <p data-success-text>Мастер получит ваши данные и свяжется с вами для подтверждения.</p>
+            <a class="text-link booking-success__vk" data-vk-community href="#" hidden>НАПИСАТЬ В СООБЩЕСТВО <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <button class="btn btn--glass" type="button" id="resetForm">ОТПРАВИТЬ ЕЩЁ ОДНУ <svg class="icon"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+
+        <aside class="booking__aside" aria-label="Другие способы связи">
+          <h3>ИЛИ НАПИШИТЕ НАПРЯМУЮ</h3>
+          <a class="contact-line" data-vk href="https://vk.com/korotkovahair"><i data-lucide="users"></i><span data-vk-text>korotkovahair</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="contact-line" data-phone href="tel:+79273786164"><i data-lucide="phone"></i><span data-phone-text>+7 (927) 378-61-64</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <p class="aside__hint">Форма не работает? Напишите мастеру — приложите услугу, дату и время.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--contacts" id="contacts">
+      <div class="layout contacts__grid">
+        <div>
+          <h2>ГДЕ НАЙТИ</h2>
+          <p class="contact-block"><i data-lucide="map-pin"></i><span data-address>г. Калининград, ул. Согласия, 46</span></p>
+          <a class="text-link" data-map href="https://yandex.ru/maps/" target="_blank" rel="noopener">ПОСТРОИТЬ МАРШРУТ <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div>
+          <h2>ЧАСЫ РАБОТЫ</h2>
+          <ul class="hours" data-hours>
+            <li><span>По записи</span><span>по договорённости</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>СВЯЗЬ</h2>
+          <a class="contact-line" data-phone-2 href="tel:+79273786164"><i data-lucide="phone"></i><span data-phone-text>+7 (927) 378-61-64</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="contact-line" data-vk href="https://vk.com/korotkovahair"><i data-lucide="users"></i><span data-vk-text>korotkovahair</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout site-footer__inner">
+      <span>© <span data-year>2026</span> <span data-footer-name>Татьяна Короткова</span></span>
+      <span>СДЕЛАНО ДЛЯ ТОГО, ЧТОБЫ ВЫ ЗАПИСАЛИСЬ</span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data/content.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
